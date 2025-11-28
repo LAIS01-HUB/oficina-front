@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Completo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .menu a {
+            color: white;
+            margin: 0 20px;
+            font-size: 18px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .container {
+            width: 600px;
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .form label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .form input, .form select, .form button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .lista .item {
+            background: #ddd;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+
+        .pagina {
+            display: none;
+        }
+
+        #oficinas {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <a onclick="mostrar('oficinas')">Oficinas</a>
+        <a onclick="mostrar('alunos')">Alunos</a>
+        <a onclick="mostrar('inscricoes')">Inscrições</a>
+    </div>
+
+    <div class="container pagina" id="oficinas">
+        <h1>Cadastro de Oficinas</h1>
+
+        <div class="form">
+            <label>Nome da Oficina</label>
+            <input type="text" placeholder= "Robótica">
+
+            <label>Vagas</label>
+            <input type="number" placeholder= "20">
+
+            <button>Cadastrar</button>
+        </div>
+
+        <h2>Lista de Oficinas</h2>
+
+        <div class="lista">
+            <div class="item">
+                <p>ID: 1</p>
+                <p>Nome: Dança</p>
+                <p>Vagas: 20</p>
+                <p>Total de Inscrições: 5</p>
+            </div>
+
+            <div class="item">
+                <p>ID: 2</p>
+                <p>Nome: Xadrez</p>
+                <p>Vagas: 15</p>
+                <p>Total de Inscrições: 8</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA ALUNOS -->
+    <div class="container pagina" id="alunos">
+        <h1>Cadastro de Alunos</h1>
+
+        <div class="form">
+            <label>Nome do Aluno</label>
+            <input type="text" placeholder="Ex: Lais">
+
+            <label>Turma</label>
+            <input type="text" placeholder="Ex: 2º Ano B">
+
+            <button>Cadastrar</button>
+        </div>
+
+        <h2>Lista de Alunos</h2>
+
+        <div class="lista">
+            <div class="item">
+                <p>ID: 1</p>
+                <p>Nome: Livia</p>
+                <p>Turma: 2º Ano B</p>
+                <p>Total de Participações: 19</p>
+            </div>
+
+            <div class="item">
+                <p>ID: 2</p>
+                <p>Nome: Eduarda</p>
+                <p>Turma: 3º Ano B</p>
+                <p>Total de Participações: 23</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA INSCRIÇÕES -->
+    <div class="container pagina" id="inscricoes">
+        <h1>Cadastro de Inscrições</h1>
+
+        <div class="form">
+            <label>Data da Inscrição</label>
+            <input type="date">
+
+            <label>Aluno</label>
+            <input type="text" placeholder="Ex: Mateus">
+
+            <label>Oficina</label>
+            <input type="text" placeholder="Robótica">
+
+            <button>Cadastrar</button>
+        </div>
+
+        <h2>Lista de Inscrições</h2>
+
+        <div class="lista">
+            <div class="item">
+                <p>ID: 1</p>
+                <p>Data: 26/11/2025</p>
+                <p>Aluna: Lais</p>
+                <p>Oficina: Dança</p>
+            </div>
+
+            <div class="item">
+                <p>ID: 2</p>
+                <p>Data: 24/11/2025</p>
+                <p>Aluno: Heloa</p>
+                <p>Oficina: Robótica</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mostrar(pagina) {
+            document.getElementById("oficinas").style.display = "none";
+            document.getElementById("alunos").style.display = "none";
+            document.getElementById("inscricoes").style.display = "none";
+
+            document.getElementById(pagina).style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
